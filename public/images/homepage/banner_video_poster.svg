@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#050e2d;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a1a4a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+  <!-- Grid lines -->
+  <line x1="0" y1="216" x2="1920" y2="216" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="432" x2="1920" y2="432" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="648" x2="1920" y2="648" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="0" y1="864" x2="1920" y2="864" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="384" y1="0" x2="384" y2="1080" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="768" y1="0" x2="768" y2="1080" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="1152" y1="0" x2="1152" y2="1080" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <line x1="1536" y1="0" x2="1536" y2="1080" stroke="#1a2d5a" stroke-width="1" opacity="0.5"/>
+  <!-- Play button circle -->
+  <circle cx="960" cy="540" r="80" fill="none" stroke="#f73c5c" stroke-width="4" opacity="0.8"/>
+  <polygon points="940,510 940,570 990,540" fill="#f73c5c" opacity="0.9"/>
+  <!-- Text -->
+  <text x="960" y="680" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="white" font-weight="bold">Assessments in Secure Centers</text>
+  <text x="960" y="730" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#48caed">SkillKwiz – Verified Skills, Simplified Hiring</text>
+</svg>

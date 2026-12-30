@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 90" width="320" height="90">
+  <!-- Icon: three overlapping pill/capsule shapes -->
+  <!-- Orange pill (bottom-left) -->
+  <ellipse cx="38" cy="58" rx="22" ry="13" fill="#ff9d00" transform="rotate(-30 38 58)"/>
+  <!-- Pink/Red pill (top) -->
+  <ellipse cx="52" cy="38" rx="22" ry="13" fill="#f73c5c" transform="rotate(-30 52 38)" opacity="0.95"/>
+  <!-- Cyan pill (right) -->
+  <ellipse cx="68" cy="52" rx="22" ry="13" fill="#48caed" transform="rotate(-30 68 52)" opacity="0.9"/>
+  <!-- Blue small pill overlay -->
+  <ellipse cx="55" cy="62" rx="14" ry="8" fill="#2a8bea" transform="rotate(-30 55 62)" opacity="0.85"/>
+
+  <!-- SkillKwiz text -->
+  <text x="105" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="bold" fill="#69226F" letter-spacing="1">SkillKwiz</text>
+  <!-- Tagline -->
+  <text x="107" y="72" font-family="Georgia, serif" font-size="16" fill="#000000" letter-spacing="0.5">How much do you know ?</text>
+</svg>
